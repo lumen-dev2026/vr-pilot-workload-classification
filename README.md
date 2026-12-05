@@ -1,3 +1,5 @@
+https://github.com/lumen-dev2026/vr-pilot-workload-classification/releases/tag/v1.0.0
+
 # Fitted models for VR pilot workload classification
 
 Download `IJISA_Fitted_Models.zip` from the GitHub Releases page and extract it. The archive contains 1,800 fitted artifacts from 10 repetitions of five pilot-grouped folds, covering four feature settings and nine classifiers.
